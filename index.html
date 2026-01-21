@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="gallery">
+        <div class="gallery-item" onclick="openLightbox(0)">
+            <img src="beno.png" alt="Image 1">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(1)">
+            <img src="beno_high.png" alt="Image 2">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(2)">
+            <img src="happy_beno.png" alt="Image 3">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(3)">
+            <img src="scary_benko.png" alt="Image 4">
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+        <span class="close" onclick="closeLightbox(event)">&times;</span>
+        <span class="arrow arrow-left" id="arrowLeft" onclick="changeImage(event, -1)">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+        </div>
+        <span class="arrow arrow-right" id="arrowRight" onclick="changeImage(event, 1)">&#10095;</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
